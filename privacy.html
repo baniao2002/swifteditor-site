@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>SwiftEditor Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for SwiftEditor for macOS.">
+  <link rel="icon" type="image/png" href="icon-256.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="top-rule" aria-hidden="true"></div>
+  <div class="frame">
+    <header class="site-header">
+      <a class="brand" href="index.html" data-keep-language aria-label="SwiftEditor">
+        <img src="icon-256.png" srcset="icon-256.png 1x, icon-512.png 2x" width="58" height="58" alt="SwiftEditor app icon">
+        <span>
+          <span class="brand-name">SwiftEditor</span>
+          <span class="brand-sub">macOS</span>
+        </span>
+      </a>
+      <nav class="lang-nav" aria-label="Language">
+        <button class="lang-button" type="button" data-set-lang="en" aria-pressed="true">English</button>
+        <button class="lang-button" type="button" data-set-lang="zh-Hans" aria-pressed="false">简体中文</button>
+        <button class="lang-button" type="button" data-set-lang="zh-Hant" aria-pressed="false">繁體中文</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="lang-section card" data-lang="en" data-title="SwiftEditor Privacy Policy" lang="en">
+        <p class="eyebrow">Privacy</p>
+        <h1>SwiftEditor Privacy Policy</h1>
+        <p class="meta">Effective date: December 19, 2026</p>
+        <p class="lede">This policy explains how SwiftEditor for macOS handles information.</p>
+
+        <div class="privacy-section">
+          <h2>About this policy</h2>
+          <p>SwiftEditor (“the App”) is developed and published by Hou Guojiang (houmac) (“the developer”, “we”, or “us”). This policy applies to the macOS version of SwiftEditor.</p>
+          <p>This website is a static informational site and does not use cookies, analytics, or advertising.</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>Information we collect</h2>
+          <p><strong>The App does not collect any personal information, and we do not upload any data to the developer’s servers.</strong> The App contains no analytics, statistics, or advertising components.</p>
+          <p>Data is sent to third-party services only when you actively use the relevant optional features:</p>
+          <ul>
+            <li>DeepSeek translation and DeepSeek voice input send the text to be translated or the recorded audio directly from your Mac to DeepSeek’s API (<a href="https://api.deepseek.com" target="_blank" rel="noopener noreferrer">api.deepseek.com</a>), subject to DeepSeek’s own terms and privacy policy. The data is not relayed through our servers.</li>
+            <li>For English pronunciation, the App first uses the macOS built-in dictionary. If the system dictionary cannot supply the result, only the current single English word is sent to <a href="https://api.dictionaryapi.dev" target="_blank" rel="noopener noreferrer">api.dictionaryapi.dev</a>; whole sentences and translations are not sent.</li>
+            <li>Apple’s Speech framework may process audio for the macOS-provided voice input, as described below.</li>
+          </ul>
+        </div>
+
+        <div class="privacy-section">
+          <h2>Data stored on your Mac</h2>
+          <p>The following data is stored only in the App’s sandbox container on your Mac (by default under <code>~/Library/Containers/com.houmac.swifteditor/</code>), so the App can restore your working state the next time you open it:</p>
+          <ul>
+            <li>open tabs, the location of each tab’s file, unsaved content, and autosave recovery copies;</li>
+            <li>settings such as the autosave interval, zoom factor, compact-window keep-on-top check interval, your chosen translation engine, DeepSeek API key, and model name;</li>
+            <li>recently opened files and recently used fonts;</li>
+            <li>window position.</li>
+          </ul>
+          <p>You can clear your recently opened files under File &gt; Open Recent at any time. If you delete the App, macOS removes the App’s data container along with it.</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>File access</h2>
+          <p>The App is sandboxed. It can read and write only files you explicitly select through the Open panel, drag-and-drop, and similar actions. To let you resume editing those files the next time the App opens, macOS creates security-scoped bookmarks for them and stores those bookmarks in the App’s container.</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>In-app purchase</h2>
+          <p>The “Lifetime” full version is provided through the App Store as a one-time, non-consumable in-app purchase. It is not a subscription and does not renew automatically. Purchase, payment, refunds, parental approval, and restoring purchases are handled by Apple under Apple’s privacy policy and App Store terms. The developer does not receive or store your payment card or bank account information.</p>
+          <p>The App reads verified purchase entitlement on your Mac through Apple’s StoreKit. It does not create an account or upload purchase receipts to our servers.</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>Screen text extraction (“Extract Text”)</h2>
+          <p>Only when you actively click or use the keyboard shortcut for Extract Text does the App capture the screen region you select. Text recognition is performed entirely on your Mac by system frameworks. Captures are not saved and do not leave your device. This feature requires Screen Recording permission in System Settings; without that permission, only this feature is unavailable, and all other features are unaffected.</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>Voice input</h2>
+          <p>The App offers two voice sources, which you choose in Settings:</p>
+          <ul>
+            <li><strong>macOS-provided (default):</strong> The App records audio with the microphone and hands it to Apple’s Speech framework to convert it to text. Apple may process the audio on your Mac or on Apple’s servers. The App does not upload recordings to, or store recordings on, the developer’s servers. The recognized text is inserted into the current document and copied to the clipboard when you finish, press the right Option key, or click in the document. Microphone and Speech Recognition permission are required the first time you use this feature.</li>
+            <li><strong>DeepSeek:</strong> The App starts recording only after you actively click the microphone button in the toolbar. Recordings are first stored in a temporary directory on your Mac and are uploaded to DeepSeek’s speech recognition endpoint (<code>https://api.deepseek.com/v1/tools/asr</code>) to be converted to text. The local temporary file is deleted immediately after recognition finishes, or when you cancel or recognition fails. The developer does not store any recording or recognition result. Before you choose this source, the App calls DeepSeek’s balance endpoint to check the API key and balance. This feature requires Microphone permission; without it, only this voice source is unavailable, and other features are unaffected.</li>
+          </ul>
+          <p>The recognized text is inserted into the current document; if there is no current document, it is copied to the clipboard.</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>Settings export</h2>
+          <p>Under Settings &gt; Import/Export, you can save your settings to a local file. The exported file contains a fixed authenticity header and includes your DeepSeek API key, model, voice input parameters, keyboard shortcuts, and interface language. The file is saved wherever you choose; the App does not upload it. The key in the file is stored in plaintext, so keep the file secure.</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>Translation</h2>
+          <p>The App provides two ways to translate:</p>
+          <ul>
+            <li><strong>macOS built-in translation</strong> (no configuration; requires macOS 15 or later): uses the macOS native Translation framework on your Mac and does not use a third-party service.</li>
+            <li><strong>DeepSeek API translation</strong> (optional): only when you enter your own DeepSeek API key and click the DeepSeek translation command is the text currently in the source input field sent directly to <code>https://api.deepseek.com</code>, subject to DeepSeek Open Platform’s privacy and data terms. Your API key is stored only in the App’s local data container and can be cleared in the App at any time.</li>
+            <li><strong>English pronunciation</strong> (optional): after an English-to-Chinese translation, the App first looks up the English word with the built-in macOS dictionary locally. If the system dictionary does not have the word (for example, in a sandbox environment), only the current single English word is sent to <code>https://api.dictionaryapi.dev</code> to obtain its pronunciation. Whole sentences, Chinese text, and translations are not sent.</li>
+          </ul>
+        </div>
+
+        <div class="privacy-section">
+          <h2>Permissions</h2>
+          <p>The App may request only the following system permissions:</p>
+          <ul>
+            <li><strong>Screen Recording:</strong> used by Extract Text; macOS asks the first time you use the feature.</li>
+            <li><strong>Microphone and Speech Recognition:</strong> used by Voice Input; macOS asks the first time you use the feature.</li>
+            <li><strong>File access:</strong> limited to files you select through the system’s Open/Save panels or drag-and-drop.</li>
+            <li><strong>Outbound network access:</strong> only when you actively use DeepSeek API translation to send an HTTPS request to <code>api.deepseek.com</code>, when looking up a single English word at <code>api.dictionaryapi.dev</code>, and when Apple’s speech recognition service needs to connect to Apple’s services.</li>
+          </ul>
+        </div>
+
+        <div class="privacy-section">
+          <h2>Children’s privacy</h2>
+          <p>The App does not collect any information and is not specifically directed to children under 13.</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>Changes to this policy</h2>
+          <p>If a change in the App’s features requires new data handling, we will update this Privacy Policy and publish the update with the relevant App release.</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>Contact</h2>
+          <p>If you have questions about this Privacy Policy, contact us at <a href="mailto:h2008@vip.163.com">h2008@vip.163.com</a>.</p>
+        </div>
+
+        <p><a class="back-link" href="index.html" data-keep-language>SwiftEditor Support</a></p>
+      </section>
+
+      <section class="lang-section card" data-lang="zh-Hans" data-title="SwiftEditor 隐私政策" lang="zh-Hans">
+        <p class="eyebrow">隐私</p>
+        <h1>SwiftEditor 隐私政策</h1>
+        <p class="meta">生效日期：2026 年 12 月 19 日</p>
+        <p class="lede">本政策说明 SwiftEditor for macOS 如何处理信息。</p>
+
+        <div class="privacy-section">
+          <h2>关于本政策</h2>
+          <p>SwiftEditor（以下简称“本应用”）由 Hou Guojiang（houmac，以下简称“开发者”或“我们”）开发并发布。本政策适用于 macOS 版本的 SwiftEditor。</p>
+          <p>本网站是静态说明页面，不使用 Cookie、分析统计或广告。</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>我们收集哪些信息</h2>
+          <p><strong>本应用不收集任何个人信息，也不向开发者服务器上传任何数据。</strong>本应用不包含分析、统计或广告组件。</p>
+          <p>只有当你主动使用相关可选功能时，数据才会发送给第三方服务：</p>
+          <ul>
+            <li>DeepSeek 精译和 DeepSeek 语音输入会把本次待翻译的文本或本次语音输入录制的音频，直接从你的 Mac 发送给 DeepSeek 的 API（<a href="https://api.deepseek.com" target="_blank" rel="noopener noreferrer">api.deepseek.com</a>），并适用 DeepSeek 自身的条款与隐私政策。数据不经过开发者服务器中转。</li>
+            <li>英译中翻译完成后，为显示英文音标，本应用会优先在本地使用 macOS 自带词典。系统词典取不到时，仅把当前单个英文单词发送至 <a href="https://api.dictionaryapi.dev" target="_blank" rel="noopener noreferrer">api.dictionaryapi.dev</a>；不发送整句和译文。</li>
+            <li>Apple 的 Speech 框架可能会处理 macOS 语音输入所需的音频，详见下文。</li>
+          </ul>
+        </div>
+
+        <div class="privacy-section">
+          <h2>本应用在你的电脑上保存哪些数据</h2>
+          <p>下列数据只保存在你的 Mac 上由系统分配给本应用的沙盒容器中（默认位于 <code>~/Library/Containers/com.houmac.swifteditor/</code>），用于下次启动时恢复你的工作状态：</p>
+          <ul>
+            <li>打开的标签页、每个标签页对应的文件位置、未保存的内容和自动保存的恢复副本；</li>
+            <li>设置项（自动保存间隔、缩放系数、紧凑窗口置顶检查间隔、你选择的翻译引擎偏好、DeepSeek API Key 与模型名）；</li>
+            <li>最近打开的文件和最近使用的字体；</li>
+            <li>窗口位置。</li>
+          </ul>
+          <p>你可以随时在“文件 → 打开最近文件”里清除打开记录。删除应用时，macOS 会连同数据容器一起删除这些数据。</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>文件访问</h2>
+          <p>本应用启用了 macOS 的应用沙盒，只能读写你通过“打开”面板、拖放等方式明确选中的文件。为了让本应用下次启动时能直接继续编辑，系统会为这些文件生成访问授权书签，保存在上述数据容器中。</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>应用内购买</h2>
+          <p>“终身完整版”通过 Apple App Store 的应用内购买提供，是一次性非消耗型购买，不是订阅，不会自动续费。购买、付款、退款、家长批准和恢复购买由 Apple 处理，适用 Apple 的隐私政策和 App Store 条款。开发者不接收、不保存你的支付卡或银行账户信息。</p>
+          <p>本应用只通过 Apple StoreKit 在本机读取已验证的购买权益，不为此建立账号，也不把购买凭证上传到开发者服务器。</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>屏幕文字提取（“提取文字”）</h2>
+          <p>只有当你主动点击或按下快捷键使用“提取文字”时，本应用才会截取你框选的屏幕区域。文字识别完全在你的 Mac 上由系统框架完成，截图不会被保存，也不会离开你的设备。使用该功能需要你在系统设置中授予“屏幕录制”权限；不授予只是无法使用这一项功能，不影响其他功能。</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>语音输入</h2>
+          <p>“语音输入”有两种来源，由你在设置里选择：</p>
+          <ul>
+            <li><strong>Mac 系统提供（默认）：</strong>本应用使用麦克风录音，并交给 Apple 的 Speech 框架转成文字；Apple 可能在本机或 Apple 服务器上处理这段音频。本应用不向开发者服务器上传、不保存录音。识别出的文字只在你说完、按右侧 Option 或点击正文时一次性插入当前文档并复制到剪贴板。首次使用需要授予麦克风和语音识别权限。</li>
+            <li><strong>DeepSeek 提供：</strong>只有在你主动点击工具栏麦克风之后才开始录音。录音先保存在本机临时目录，识别完成（或取消、失败）后立即删除。这段音频会上传到 DeepSeek 的语音识别接口（<code>https://api.deepseek.com/v1/tools/asr</code>）转成文字，开发者不保存任何录音或识别结果。在选择该来源前，本应用会先调用 DeepSeek 的余额接口检查 API Key 与余额。使用该功能需要授予麦克风权限；不授予只是无法使用这一种语音输入方式，不影响其他功能。</li>
+          </ul>
+          <p>识别出的文字只会插入你当前编辑的文档；当前没有可插入的文档时，复制到剪贴板。</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>设置导出</h2>
+          <p>在“设置 → 导入/导出”中，可以把设置保存成一个本地文件。导出文件带有固定防伪头部，内容包含 DeepSeek API Key、模型、语音输入参数、快捷键和界面语言。文件由你选择保存位置，本应用不会上传。文件里的 Key 是明文，请妥善保管。</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>英汉互译</h2>
+          <p>本应用提供两种翻译方式：</p>
+          <ul>
+            <li><strong>Mac 自带翻译</strong>（无需配置，需 macOS 15 及以上）：调用 macOS 系统原生 Translation 框架在你的电脑上完成端侧翻译，不经第三方接口。</li>
+            <li><strong>DeepSeek API 翻译</strong>（可选）：仅在你自己填写 DeepSeek API Key 并点击 DeepSeek 翻译时，将当前源输入框中的文本直接发送至 <code>https://api.deepseek.com</code>，适用 DeepSeek 开放平台的隐私与数据条款。你的 API Key 只保存在本机应用数据容器内，可随时在应用内清除。</li>
+            <li><strong>英文音标</strong>（可选）：英译中翻译完成后，本应用优先在本地用 macOS 自带词典查询英文读音。若系统词典没有该词（例如在沙盒环境中），只会把当前单个英文单词发送至 <code>https://api.dictionaryapi.dev</code> 获取音标；整句、中文和译文都不会发送。</li>
+          </ul>
+        </div>
+
+        <div class="privacy-section">
+          <h2>权限说明</h2>
+          <p>本应用可能向系统申请的权限仅有：</p>
+          <ul>
+            <li><strong>屏幕录制：</strong>用于“提取文字”，首次使用时由系统询问；</li>
+            <li><strong>麦克风与语音识别：</strong>用于“语音输入文字”，首次使用时由系统询问；</li>
+            <li><strong>文件访问：</strong>仅限你在系统“打开/存储”面板中选择或拖放的文件；</li>
+            <li><strong>出站网络访问：</strong>仅在你主动使用 DeepSeek API 翻译时向 <code>api.deepseek.com</code> 发起 HTTPS 请求、为单个英文单词查询音标时向 <code>api.dictionaryapi.dev</code> 发起 HTTPS 请求，以及 Apple 语音识别在需要时可能连接 Apple 服务。</li>
+          </ul>
+        </div>
+
+        <div class="privacy-section">
+          <h2>儿童隐私</h2>
+          <p>本应用不收集任何信息，也未特别面向 13 岁以下的儿童。</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>政策变更</h2>
+          <p>如果本应用的功能发生变化并需要处理新的数据，我们会同步更新本隐私政策，并随相关版本发布。</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>联系我们</h2>
+          <p>如果你对本隐私政策有疑问，请联系：<a href="mailto:h2008@vip.163.com">h2008@vip.163.com</a>。</p>
+        </div>
+
+        <p><a class="back-link" href="index.html" data-keep-language>SwiftEditor 技术支持</a></p>
+      </section>
+
+      <section class="lang-section card" data-lang="zh-Hant" data-title="SwiftEditor 隱私權政策" lang="zh-Hant">
+        <p class="eyebrow">隱私</p>
+        <h1>SwiftEditor 隱私權政策</h1>
+        <p class="meta">生效日期：2026 年 12 月 19 日</p>
+        <p class="lede">本政策說明 SwiftEditor for macOS 如何處理資訊。</p>
+
+        <div class="privacy-section">
+          <h2>關於本政策</h2>
+          <p>SwiftEditor（以下簡稱「本 App」）由 Hou Guojiang（houmac，以下簡稱「開發者」或「我們」）開發並發布。本政策適用於 macOS 版本的 SwiftEditor。</p>
+          <p>本網站是靜態說明頁面，不使用 Cookie、分析統計或廣告。</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>我們收集哪些資訊</h2>
+          <p><strong>本 App 不收集任何個人資訊，也不向開發者伺服器上傳任何資料。</strong>本 App 不包含分析、統計或廣告元件。</p>
+          <p>只有當你主動使用相關選用功能時，資料才會傳送給第三方服務：</p>
+          <ul>
+            <li>DeepSeek 精譯和 DeepSeek 語音輸入會把本次待翻譯的文字或本次語音輸入錄製的音訊，直接從你的 Mac 傳送給 DeepSeek 的 API（<a href="https://api.deepseek.com" target="_blank" rel="noopener noreferrer">api.deepseek.com</a>），並適用 DeepSeek 自身的條款與隱私權政策。資料不經過開發者伺服器中轉。</li>
+            <li>英譯中翻譯完成後，為顯示英文音標，本 App 會優先在本機使用 macOS 內建辭典。系統辭典查不到時，僅把目前單一英文單字傳送至 <a href="https://api.dictionaryapi.dev" target="_blank" rel="noopener noreferrer">api.dictionaryapi.dev</a>；不會傳送整句和譯文。</li>
+            <li>Apple 的 Speech 框架可能會處理 macOS 語音輸入所需的音訊，詳見下文。</li>
+          </ul>
+        </div>
+
+        <div class="privacy-section">
+          <h2>本 App 在你的電腦上儲存哪些資料</h2>
+          <p>下列資料只儲存在你的 Mac 上由系統分配給本 App 的沙盒容器中（預設位於 <code>~/Library/Containers/com.houmac.swifteditor/</code>），用於下次啟動時恢復你的工作狀態：</p>
+          <ul>
+            <li>開啟的分頁、每個分頁對應的檔案位置、未儲存的內容和自動儲存的恢復副本；</li>
+            <li>設定項目（自動儲存間隔、縮放比例、精簡視窗置頂檢查間隔、你選擇的翻譯引擎偏好、DeepSeek API 金鑰與模型名稱）；</li>
+            <li>最近開啟的檔案和最近使用的字型；</li>
+            <li>視窗位置。</li>
+          </ul>
+          <p>你可以隨時在「檔案 → 開啟最近使用項目」裡清除開啟紀錄。刪除 App 時，macOS 會連同資料容器一起刪除這些資料。</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>檔案存取</h2>
+          <p>本 App 啟用了 macOS 的 App 沙盒，只能讀寫你透過「開啟」面板、拖放等方式明確選取的檔案。為了讓本 App 下次啟動時能直接繼續編輯，系統會為這些檔案產生存取授權書籤，儲存在上述資料容器中。</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>App 內購買</h2>
+          <p>「終身完整版」透過 Apple App Store 的 App 內購買提供，是一次性非消耗型購買，不是訂閱，不會自動續訂。購買、付款、退款、家長核准和恢復購買由 Apple 處理，適用 Apple 的隱私權政策和 App Store 條款。開發者不接收、不儲存你的支付卡或銀行帳戶資訊。</p>
+          <p>本 App 只透過 Apple StoreKit 在本機讀取已驗證的購買權益，不為此建立帳號，也不把購買憑證上傳到開發者伺服器。</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>螢幕文字擷取（「擷取文字」）</h2>
+          <p>只有當你主動點選或按下快捷鍵使用「擷取文字」時，本 App 才會擷取你框選的螢幕區域。文字辨識完全在你的 Mac 上由系統框架完成，畫面不會被儲存，也不會離開你的裝置。使用此功能需要你在系統設定中授予「螢幕錄製」權限；不授予只會無法使用這一項功能，不影響其他功能。</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>語音輸入</h2>
+          <p>「語音輸入」有兩種來源，由你在設定中選擇：</p>
+          <ul>
+            <li><strong>由 Mac 系統提供（預設）：</strong>本 App 使用麥克風錄音，並交給 Apple 的 Speech 框架轉成文字；Apple 可能在本機或 Apple 伺服器上處理這段音訊。本 App 不向開發者伺服器上傳、不儲存錄音。辨識出的文字只會在你說畢、按下右側 Option 或點選內文時，一次性插入目前文件並複製到剪貼簿。首次使用需要授予麥克風和語音辨識權限。</li>
+            <li><strong>由 DeepSeek 提供：</strong>只有在你主動點選工具列麥克風之後才開始錄音。錄音先儲存在本機暫存目錄，辨識完成（或取消、失敗）後立即刪除。這段音訊會上傳到 DeepSeek 的語音辨識介面（<code>https://api.deepseek.com/v1/tools/asr</code>）轉成文字，開發者不儲存任何錄音或辨識結果。在選擇此來源前，本 App 會先呼叫 DeepSeek 的餘額介面檢查 API 金鑰與餘額。使用此功能需要授予麥克風權限；不授予只會無法使用這一種語音輸入方式，不影響其他功能。</li>
+          </ul>
+          <p>辨識出的文字只會插入你目前編輯的文件；目前沒有可插入的文件時，會複製到剪貼簿。</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>設定匯出</h2>
+          <p>在「設定 → 匯入/匯出」中，可以把設定儲存成一個本機檔案。匯出檔案帶有固定防偽標頭，內容包含 DeepSeek API 金鑰、模型、語音輸入參數、快捷鍵和介面語言。檔案由你選擇儲存位置，本 App 不會上傳。檔案裡的金鑰是明文，請妥善保管。</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>英漢互譯</h2>
+          <p>本 App 提供兩種翻譯方式：</p>
+          <ul>
+            <li><strong>Mac 內建翻譯</strong>（無需設定，需 macOS 15 或以上版本）：呼叫 macOS 原生 Translation 框架在你的電腦上完成端側翻譯，不經第三方介面。</li>
+            <li><strong>DeepSeek API 翻譯</strong>（選用）：只有在你自行填寫 DeepSeek API 金鑰並點選 DeepSeek 翻譯時，才會把目前來源輸入框中的文字直接傳送至 <code>https://api.deepseek.com</code>，適用 DeepSeek 開放平台的隱私與資料條款。你的 API 金鑰只儲存在本機 App 資料容器內，可隨時在 App 內清除。</li>
+            <li><strong>英文音標</strong>（選用）：英譯中翻譯完成後，本 App 優先在本機用 macOS 內建辭典查詢英文讀音。若系統辭典沒有該字（例如在沙盒環境中），只會把目前單一英文單字傳送至 <code>https://api.dictionaryapi.dev</code> 取得音標；整句、中文和譯文都不會傳送。</li>
+          </ul>
+        </div>
+
+        <div class="privacy-section">
+          <h2>權限說明</h2>
+          <p>本 App 可能向系統申請的權限僅有：</p>
+          <ul>
+            <li><strong>螢幕錄製：</strong>用於「擷取文字」，首次使用時由系統詢問；</li>
+            <li><strong>麥克風與語音辨識：</strong>用於「語音輸入文字」，首次使用時由系統詢問；</li>
+            <li><strong>檔案存取：</strong>僅限你在系統「開啟/儲存」面板中選擇或拖放的檔案；</li>
+            <li><strong>對外網路存取：</strong>僅在你主動使用 DeepSeek API 翻譯時向 <code>api.deepseek.com</code> 發起 HTTPS 請求、為單一英文單字查詢音標時向 <code>api.dictionaryapi.dev</code> 發起 HTTPS 請求，以及 Apple 語音辨識在需要時可能連接 Apple 服務。</li>
+          </ul>
+        </div>
+
+        <div class="privacy-section">
+          <h2>兒童隱私</h2>
+          <p>本 App 不收集任何資訊，也未特別針對 13 歲以下的兒童。</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>政策變更</h2>
+          <p>如果本 App 的功能發生變化並需要處理新的資料，我們會同步更新本隱私權政策，並隨相關版本發布。</p>
+        </div>
+
+        <div class="privacy-section">
+          <h2>聯絡我們</h2>
+          <p>如果你對本隱私權政策有疑問，請聯絡：<a href="mailto:h2008@vip.163.com">h2008@vip.163.com</a>。</p>
+        </div>
+
+        <p><a class="back-link" href="index.html" data-keep-language>SwiftEditor 技術支援</a></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Hou Guojiang</p>
+      <p>SwiftEditor</p>
+    </footer>
+  </div>
+  <script src="script.js" defer></script>
+</body>
+</html>
